@@ -12,6 +12,6 @@ The goal of this application is to help users to be more effective at memorizing
 
 ![image](https://user-images.githubusercontent.com/76441563/110227375-7615f000-7ebd-11eb-98bd-235a5adc39b2.png)
 
-2. Welcome
+2. Home
 
 ![image](https://user-images.githubusercontent.com/76441563/110227538-03a60f80-7ebf-11eb-958e-d381fd40068d.png)
