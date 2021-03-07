@@ -4,7 +4,7 @@ The goal of this application is to help users to be more effective at memorizing
 
 ## **Implementation**
 * Front-end - ReactJS/Typescript
-* API - [](https://scripture.api.bible/)
+* API - [https://scripture.api.bible/](https://scripture.api.bible/)
 * Back-end - PostgresSQL
 
 ## **Proposed Screens**
